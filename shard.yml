@@ -1,0 +1,10 @@
+name: ara5725
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Document Digitization Planner — Local document digitization planner with goals, tasks, deadlines and on-device reminders (ARA 5725, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5725:
+    main: src/main.cr
